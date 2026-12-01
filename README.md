@@ -10,7 +10,7 @@ until then. A program imports one or the other, not both: both declare
 `regex`, and importing both is a compile error.
 
 ```goose
-import regex from "SorinS/regexgoose@v0.9.5";
+import regex from "SorinS/regexgoose@v0.9.6";
 
 fn main() {
     let setting = regex::compile("""(?m)^(\w+):[ \t]*(.*)$""");
